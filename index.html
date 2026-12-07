@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IROS — Finanzas para autónomos</title>
+<meta name="description" content="IROS es una aplicación de escritorio para gestionar las finanzas de un autónomo. Todos los datos se guardan en tu Mac.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #0b1220;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+  }
+  main { max-width: 640px; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid #1e293b;
+    border-radius: 999px;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #3b82f6; }
+  h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -0.03em; }
+  h1 span { color: #60a5fa; }
+  p { color: #94a3b8; font-size: 17px; line-height: 1.6; margin: 0 0 16px; }
+  ul { color: #94a3b8; line-height: 1.8; padding-left: 20px; margin: 24px 0 32px; }
+  a { color: #93c5fd; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    background: #2563eb;
+    color: #fff;
+  }
+  .btn.secondary { background: transparent; border: 1px solid #334155; color: #e2e8f0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #1e293b; color: #64748b; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge"><span class="dot"></span> Aplicación de escritorio para macOS</div>
+  <h1>IROS<br><span>Finanzas para autónomos.</span></h1>
+  <p>IROS es una aplicación personal para llevar trabajos, clientes, gastos, impuestos y calendario en un solo sitio.</p>
+  <p>Todo se guarda <strong style="color:#e2e8f0">en tu Mac</strong>. No hay cuentas en la nube, ni servidores propios, ni publicidad.</p>
+  <ul>
+    <li>Gestión de trabajos, clientes y gastos</li>
+    <li>Cálculo de impuestos y reparto 50/20/30</li>
+    <li>Calendario local de macOS y Google Calendar</li>
+  </ul>
+  <div class="actions">
+    <a class="btn" href="./privacidad.html">Política de privacidad</a>
+    <a class="btn secondary" href="mailto:isaacrcma@gmail.com">Contacto</a>
+  </div>
+  <footer>© 2026 IROS · isaacrcma@gmail.com</footer>
+</main>
+</body>
+</html>
